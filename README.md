@@ -77,7 +77,7 @@ python detector/scripts/score_human_verified.py \
 }
 ```
 
-Yibing Liu and Yangze Liu contributed equally.
+Yibing Liu and [Yangze Liu](https://yangzeliu.github.io/) contributed equally.
 
 ## License
 
